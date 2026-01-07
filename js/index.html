@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Tutorium 2026-07-01</title>
+
+    <script defer src="scriptForm.js"></script>
+    <script defer src="scriptDarstellung.js"></script>
+
+    <style>
+        p {
+            display: none;
+            color: red;
+            /*display: block;*/
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Darstellung von Personen</h1>
+
+    <h2>Erstellen von Personen</h2>
+
+    <form>
+        <label for="vorname">Vorname</label>
+        <input type="text" id="vorname"/>
+        <p id="vornameError">Vorname muss mehr als 3 Zeichen lang sein</p>
+
+        <br>
+
+        <label for="nachname">Nachname</label>
+        <input type="text" id="nachname"/>
+        <p id="nachnameError">Nachname muss mehr als 3 Zeichen lang sein</p>
+
+        <br>
+
+        <label for="alter">Alter</label>
+        <input type="number" id="alter"/>
+        <p  id="alterError">Alter kann nur zwischen 0 und 200 Jahre sein</p>
+
+        <br>
+
+        <button type="button" id="submit">Weiter</button>
+
+    </form>
+
+    <h2>Alle schon erstellten Personen</h2>
+
+    <div id="erstelltePersonen"></div>
+</body>
+</html>
